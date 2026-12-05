@@ -1,3 +1,5 @@
+<img align="right" width="120" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnpqeHU0a3k2dHphYzh0dGRiemp5emFlZmwzNTg1c2RxdWNqaW5ycSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QZyBvNVaMbIZ9yadec/giphy.gif" alt="Minimal animation" />
+
 # Probal Khanra
 
 Electrical Engineering student at BCREC. I build embedded hardware, firmware, and native developer tools.
@@ -15,10 +17,8 @@ Electrical Engineering student at BCREC. I build embedded hardware, firmware, an
 - **Hardware & RF:** Schematic & PCB layout (KiCad), I2C/SPI sensor integration, LoRa (`SX1278` / Ra-02) mesh networking, freeform circuit construction
 - **Desktop & Systems Tooling:** Rust, Tauri v2, TypeScript, React
 
+**Currently building:** Maintaining [Fluxon](https://github.com/Probal-Khanra/Fluxon) and developing a decentralized LoRa (`SX1278` / STM32) mesh network for off-grid communication.
+
 ---
 
-<p align="left">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnpqeHU0a3k2dHphYzh0dGRiemp5emFlZmwzNTg1c2RxdWNqaW5ycSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QZyBvNVaMbIZ9yadec/giphy.gif" width="140" alt="Minimal animation">
-</p>
-
-**[Portfolio](https://probal-portfolio.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/probal-khanra/)**
+**[Portfolio](https://probal.dpdns.org/)** · **[LinkedIn](https://www.linkedin.com/in/probal-khanra/)**
